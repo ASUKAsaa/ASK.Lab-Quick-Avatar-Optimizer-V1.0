@@ -1,0 +1,12 @@
+{
+  "name": "com.asklab.avatar-optimizer",
+  "displayName": "ASK.Lab Avatar Optimizer",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "description": "An editor tool for reviewing avatar textures and adjusting their maximum import resolutions in bulk.",
+  "author": {
+    "name": "ASK.Lab",
+    "url": "https://github.com/ASUKAsaa/ASK.Lab-Quick-Avatar-Optimizer-V1.0"
+  },
+  "url": "https://github.com/ASUKAsaa/ASK.Lab-Quick-Avatar-Optimizer-V1.0"
+}
